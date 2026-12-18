@@ -1,0 +1,113 @@
+{
+  "output": "cycle.png",
+  "perspective": "side2",
+  "archetype": "side_chibi_64",
+  "cellSize": [
+    64,
+    64
+  ],
+  "sheetSize": [
+    256,
+    128
+  ],
+  "cols": 4,
+  "rows": [
+    "R",
+    "L"
+  ],
+  "recommendedFps": 5.55,
+  "frameDurationMs": 180,
+  "canonicalDirsUsed": [
+    "R"
+  ],
+  "autoMirroredDirs": [
+    "L"
+  ],
+  "stabilized": true,
+  "lockHead": true,
+  "qc": {
+    "pass": true,
+    "totalClipFrames": 0,
+    "totalEmptyFrames": 0,
+    "floatingFootRows": [],
+    "maxBobSpanPx": 0,
+    "maxNeckShearPx": 0.0,
+    "maxHeadCxWobblePx": 0.0,
+    "maxHatTipWobblePx": 0.0,
+    "maxHeadPixelBoilPct": 0.0,
+    "hint": null,
+    "perRow": [
+      {
+        "frames": 4,
+        "emptyFrames": 0,
+        "clipFrames": 0,
+        "minH": 45,
+        "maxH": 45,
+        "bobSpanPx": 0,
+        "y0PerFrame": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "y1PerFrame": [
+          59,
+          59,
+          59,
+          59
+        ],
+        "footPlantF4toF5Px": null,
+        "footPlantF8toF1Px": null,
+        "floatingFootAlert": false,
+        "neckShearSpanPx": 0.0,
+        "minFootSpanPx": 9,
+        "maxFootSpanPx": 19,
+        "hatTipWobblePx": 0.0,
+        "headWidthJitterPx": 0,
+        "torsoCxWobblePx": 0.0,
+        "headPixelBoilPct": 0.0,
+        "dir": "R",
+        "headCxWobblePx": 0.0
+      },
+      {
+        "frames": 4,
+        "emptyFrames": 0,
+        "clipFrames": 0,
+        "minH": 45,
+        "maxH": 45,
+        "bobSpanPx": 0,
+        "y0PerFrame": [
+          15,
+          15,
+          15,
+          15
+        ],
+        "y1PerFrame": [
+          59,
+          59,
+          59,
+          59
+        ],
+        "footPlantF4toF5Px": null,
+        "footPlantF8toF1Px": null,
+        "floatingFootAlert": false,
+        "neckShearSpanPx": 0.0,
+        "minFootSpanPx": 9,
+        "maxFootSpanPx": 19,
+        "hatTipWobblePx": 0.0,
+        "headWidthJitterPx": 0,
+        "torsoCxWobblePx": 0.0,
+        "headPixelBoilPct": 0.0,
+        "dir": "L",
+        "headCxWobblePx": 0.0
+      }
+    ]
+  },
+  "distinctFrames": 4,
+  "sourceSize": [
+    1672,
+    941
+  ],
+  "keyLeakPercent": 0.0,
+  "neckY": 37
+}

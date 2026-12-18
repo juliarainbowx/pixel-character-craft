@@ -318,7 +318,7 @@ def assemble_sheet(perspective, archetype, input_dir, prefix, output_path, patte
     hints = []
     if floating_rows:
         hints.append(f"FLOATING_FOOT alert on {floating_rows}: heel strike moved UP instead of DOWN. Avoid --sym-bob or use 1-shot 2x4 ref2 cards.")
-    if lock_head and cell >= 64:
+    if lock_head and archetype in ("studio_64", "heroic_128"):
         hints.append("Note: --lock-head on studio_64/heroic_128 can create a rigid 'chicken-head' feel; prefer natural 1-shot 2x4 extraction without --lock-head.")
     elif not lock_head and cell <= 48 and (max_hat_wobble >= 1.0 or max_boil >= 14.0):
         hints.append("Oversized hat/head pixel boiling on 32x32/48x48 detected; optional --lock-head can stabilize tall hats.")
